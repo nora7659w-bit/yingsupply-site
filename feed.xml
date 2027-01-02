@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Ying Sourcing</title>
+    <link>https://yingsupply.com/</link>
+    <description>China sourcing and procurement services based in Ningbo: supplier sourcing, factory visits, quality inspection, private label and custom packaging, consolidation and shipping coordination.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 02 Jan 2027 01:12:00 +0800</lastBuildDate>
+    <item>
+      <title>12-step order process published and official email added</title>
+      <link>https://yingsupply.com/</link>
+      <guid isPermaLink="true">https://yingsupply.com/#v22-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:12:00 +0800</pubDate>
+      <description>The site now shows the full 12-step order process, from inquiry to after-sales and repeat orders, and the official email info@yingsupply.com in the contact section and footer.</description>
+    </item>
+    <item>
+      <title>Corporate email info@yingsupply.com is live</title>
+      <link>https://yingsupply.com/</link>
+      <guid isPermaLink="true">https://yingsupply.com/#email-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:37:00 +0800</pubDate>
+      <description>Ying Sourcing's official mailbox info@yingsupply.com is set up with verified MX, SPF and DKIM records.</description>
+    </item>
+    <item>
+      <title>Ying Sourcing website launched</title>
+      <link>https://yingsupply.com/</link>
+      <guid isPermaLink="true">https://yingsupply.com/#launch-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 21:09:00 +0800</pubDate>
+      <description>Ying Sourcing, a Ningbo-based China sourcing and procurement service, launched its website at yingsupply.com, with 12 product categories, three inquiry entries and an inquiry form.</description>
+    </item>
+  </channel>
+</rss>
