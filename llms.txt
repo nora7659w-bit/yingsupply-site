@@ -36,5 +36,10 @@
 
 ## Links
 
-- Website: https://yingsupply.com/
+- [Ying Sourcing — home](https://yingsupply.com/)
+- [Sitemap](https://yingsupply.com/sitemap.xml)
+- [RSS feed — latest updates](https://yingsupply.com/feed.xml)
+- [AI summary — who we are and what we do](https://yingsupply.com/ai/summary.json)
+- [FAQ — machine-readable](https://yingsupply.com/ai/faq.json)
+- [Services — machine-readable](https://yingsupply.com/ai/service.json)
 - Contact: WhatsApp +86 130 7190 3617, inquiry form on the website.
